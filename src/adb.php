@@ -1,4 +1,4 @@
-<?php
+src/adb.php<?php
 /**
  * 
  *    Copyright (C) 2002-2022 MlgmXyysd All Rights Reserved.
@@ -242,3 +242,4 @@ class ADB {
     }
 }
 ?>
+
